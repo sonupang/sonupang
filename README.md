@@ -1,64 +1,86 @@
-<h1 align="center">Hi 👋, I'm Shinad Sanjil</h1>
 
-<h3 align="center">Freelance Vibe Coder | Web Developer</h3>
+<div align="center">
 
-<p align="center">
-  Building the Future with AI 🚀
-</p>
+# SHINAD SANCHIL
 
-## 👨‍💻 About Me
+### Freelance Vibe Coder | Web Developer
 
-I'm a freelance vibe coder building modern websites
-and digital experiences under the Fathah Noor brand.
+**Building the Future with AI 🚀**
 
-- 🌐 Website Development
-- 🤖 AI-Powered Development
-- 💡 Creative Digital Projects
-- 🚀 Always learning and building
+Turning ideas into modern digital experiences.
 
+[![GitHub](https://img.shields.io/badge/GitHub-sonupang-181717?style=for-the-badge&logo=github)](https://github.com/sonupang)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Fathah_Noor-3368A0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fathahbrand.base44.app)
+
+</div>
+
+---
+
+## 👋 About Me
+
+Hello! I'm **Shinad Sanchil**, a freelance vibe coder and digital creator building projects under the **Fathah Noor** brand.
+
+I enjoy transforming creative ideas into functional digital experiences using modern development tools and AI-assisted workflows.
+
+- 🌐 Building modern and responsive websites.
+- 🤖 Exploring AI-powered development.
+- 💡 Creating innovative digital projects.
+- 📚 Continuously learning new technologies.
+- 🎯 Working towards building useful digital products.
 
 ## 🛠️ Skills & Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,github,vscode" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Web_Development-Professional-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Assisted_Development-Exploring-purple?style=for-the-badge" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,github,vscode&perline=5" />
 
-## 📊 GitHub Statistics
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sonupang&show_icons=true&theme=default" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonupang&layout=compact&theme=default" height="165"/>
-</p>
+**Areas of Interest**
 
+- Web Development
+- Responsive Web Design
+- AI-Assisted Development
+- Digital Product Creation
 
 ## 🚀 Featured Projects
 
-- **QRFlow** – Dynamic QR Code Platform
-- **BuildMe** – Mobile App Builder
-- **CYBERSPACE** – 3D Multiplayer Game
-- **Safar Companion** – Smart Travel Companion
+### QRFlow
+Dynamic QR Code Platform
 
-## 🌐 Connect With Me
+### BuildMe
+Mobile App Builder Concept
 
-<p align="center">
-  <a href="https://github.com/sonupang">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="YOUR_INSTAGRAM_URL">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
+### CYBERSPACE
+3D Multiplayer Game Project
 
-<p align="center">
-  <b>Brand: Fathah Noor</b>
-</p>
+### Safar Companion
+Smart Travel Companion Application
 
-**Fathah Noor | Building the Future with AI**
+## 📊 GitHub Activity
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sonupang&theme=default)
+
+</div>
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonupang)
+
+[![Website](https://img.shields.io/badge/Fathah_Noor-3368A0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fathahbrand.base44.app)
+
+</div>
+
+---
+
+<div align="center">
+
+**FATHAH NOOR**
+
+*Building the Future with AI 🚀*
+
+</div>
