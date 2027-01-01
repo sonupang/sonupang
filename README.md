@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Shinad Sanchil</h1>
+<h1 align="center">Hi 👋, I'm Shinad Sanjil</h1>
 
 <h3 align="center">Freelance Vibe Coder | Web Developer</h3>
 
