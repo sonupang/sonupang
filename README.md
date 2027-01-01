@@ -35,11 +35,22 @@ and digital experiences under the Fathah Noor brand.
 - CYBERSPACE – 3D Game Project
 - Safar Companion – Smart Travel App
 
-## 📫 Connect
+## 🌐 Connect With Me
 
-- GitHub: https://github.com/sonupang
-- Website: https://fathahbrand.base44.app
+<p align="center">
+  <a href="https://github.com/sonupang">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="YOUR_INSTAGRAM_URL">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
----
+<p align="center">
+  <b>Brand: Fathah Noor</b>
+</p>
 
 **Fathah Noor | Building the Future with AI**
