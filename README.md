@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Shinad Sanjil</h1>
 
 <h3 align="center">Freelance Vibe Coder | Web Developer</h3>
@@ -17,13 +16,17 @@ and digital experiences under the Fathah Noor brand.
 - 💡 Creative Digital Projects
 - 🚀 Always learning and building
 
+
 ## 🛠️ Skills & Technologies
 
-- HTML & CSS
-- JavaScript
-- Responsive Web Design
-- AI Development Tools
-- GitHub
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,github,vscode" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web_Development-Professional-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Assisted_Development-Exploring-purple?style=for-the-badge" />
+</p>
 
 ## 🚀 My Projects
 
