@@ -28,6 +28,13 @@ and digital experiences under the Fathah Noor brand.
   <img src="https://img.shields.io/badge/AI_Assisted_Development-Exploring-purple?style=for-the-badge" />
 </p>
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sonupang&show_icons=true&theme=default" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonupang&layout=compact&theme=default" height="165"/>
+</p>
+
 
 ## 🚀 Featured Projects
 
