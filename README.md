@@ -3,77 +3,56 @@
 
 # SHINAD SANCHIL
 
-### Freelance Vibe Coder | Web Developer
+**Independent Digital Creator · Freelance Vibe Coder**
 
-**Building the Future with AI 🚀**
+Building digital products, websites and interactive experiences.
 
-Turning ideas into modern digital experiences.
-
-[![GitHub](https://img.shields.io/badge/GitHub-sonupang-181717?style=for-the-badge&logo=github)](https://github.com/sonupang)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Fathah_Noor-3368A0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fathahbrand.base44.app)
+[GitHub](https://github.com/sonupang) &nbsp;·&nbsp;
+[Website](https://fathahbrand.base44.app)
 
 </div>
 
 ---
 
-## 👋 About Me
+## PROFILE
 
-Hello! I'm **Shinad Sanchil**, a freelance vibe coder and digital creator building projects under the **Fathah Noor** brand.
+I'm Shinad Sanchil, an independent digital creator working under **Fathah Noor**.
 
-I enjoy transforming creative ideas into functional digital experiences using modern development tools and AI-assisted workflows.
+I use modern development platforms and AI-assisted workflows to transform ideas into practical digital products.
 
-- 🌐 Building modern and responsive websites.
-- 🤖 Exploring AI-powered development.
-- 💡 Creating innovative digital projects.
-- 📚 Continuously learning new technologies.
-- 🎯 Working towards building useful digital products.
+My focus is on web experiences, creative applications and interactive technology.
 
-## 🛠️ Skills & Technologies
+## SELECTED WORK
 
-<div align="center">
+| PROJECT | DESCRIPTION |
+|:--|:--|
+| **QRFlow** | Dynamic QR code management platform. |
+| **BuildMe** | Mobile application builder concept. |
+| **CYBERSPACE** | 3D multiplayer gaming experience. |
+| **Safar Companion** | Smart travel companion application. |
 
-<img src="https://skillicons.dev/icons?i=html,css,js,github,vscode&perline=5" />
+## TECHNOLOGY
 
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,github,vscode" height="38"/>
+</p>
 
-**Areas of Interest**
+**Focus areas**
 
-- Web Development
-- Responsive Web Design
-- AI-Assisted Development
-- Digital Product Creation
+Web Development · Responsive Interfaces · AI-Assisted Development · Digital Products · Interactive Experiences
 
-## 🚀 Featured Projects
+## CURRENT FOCUS
 
-### QRFlow
-Dynamic QR Code Platform
+- Developing independent digital projects.
+- Improving web development skills.
+- Exploring AI-powered development workflows.
+- Building practical solutions through technology.
 
-### BuildMe
-Mobile App Builder Concept
+## CONTACT
 
-### CYBERSPACE
-3D Multiplayer Game Project
+**GitHub:** [@sonupang](https://github.com/sonupang)
 
-### Safar Companion
-Smart Travel Companion Application
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=sonupang&theme=default)
-
-</div>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sonupang)
-
-[![Website](https://img.shields.io/badge/Fathah_Noor-3368A0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fathahbrand.base44.app)
-
-</div>
+**Website:** [Fathah Noor](https://fathahbrand.base44.app)
 
 ---
 
@@ -81,6 +60,6 @@ Smart Travel Companion Application
 
 **FATHAH NOOR**
 
-*Building the Future with AI 🚀*
+Building the Future with AI.
 
 </div>
