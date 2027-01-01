@@ -28,12 +28,13 @@ and digital experiences under the Fathah Noor brand.
   <img src="https://img.shields.io/badge/AI_Assisted_Development-Exploring-purple?style=for-the-badge" />
 </p>
 
-## 🚀 My Projects
 
-- QRFlow – Dynamic QR Platform
-- BuildMe – Mobile App Project
-- CYBERSPACE – 3D Game Project
-- Safar Companion – Smart Travel App
+## 🚀 Featured Projects
+
+- **QRFlow** – Dynamic QR Code Platform
+- **BuildMe** – Mobile App Builder
+- **CYBERSPACE** – 3D Multiplayer Game
+- **Safar Companion** – Smart Travel Companion
 
 ## 🌐 Connect With Me
 
